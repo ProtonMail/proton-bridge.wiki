@@ -26,13 +26,14 @@ In this article, we will shift the focus to EML files as singular emails, howeve
 
 ## What are EML Files?
 
-Email is a very old protocol, and EML files are no different. It's an old file extension which is described in [RFC-822](https://www.ietf.org/rfc/rfc0822.txt) and later expanded by [RFC-1521](https://www.ietf.org/rfc/rfc1521.txt) and [RFC-5322](https://www.ietf.org/rfc/rfc5322.txt). Even though the format is clearly defined, not all providers fully abide by the format, and some messages might have invalid formatting — the typical culprit is invalid headers. Software bugs in email clients / provider services can also cause RFC-invalid messages.
+Email is a very old protocol, and EML files are used as file format to store mail content on disk. The most widely cited standard for electronic message is [RFC-822](https://www.ietf.org/rfc/rfc0822.txt). It was later expanded and obsoleted by many e.g. [RFC-1521](https://www.ietf.org/rfc/rfc1521.txt), [RFC-5322](https://www.ietf.org/rfc/rfc5322.txt) and others. Even though the original format didn't changed much over the years, not all providers fully abide by the format, and some messages might have invalid formatting — e.g. invalid headers field or encoding. Software bugs in email clients / provider services can also cause RFC-invalid messages.
 
-That said, EML files are simple text files with specific formatting rules. You can open an EML file in a text editor to make changes and resolve any issues which might be causing it to not be imported. There are also free and open-source tools to work with EMLs.
-
-Proton Mail Bridge verifies all messages for RFC-validity before importing, so if a message is not valid, it will not be imported. If you believe a message is valid and still not imported, you can always reach out to us for assistance.
+That said, EML files are simple text files with specific formatting rules. You can open an EML file in a text editor to make changes and resolve many issues which might be cause the import failure. There are also free and open-source tools to work with EMLs.
 
 Email clients such as Thunderbird can also be used to open and read EML files without importing them, this is sometimes helpful to sort out messages before importing them.
+
+Proton Mail Bridge tries to fix formatting issues IMAP import and convert the encoding to utf8 to follow RFC standards (RFC3501 and some extensions), but only is situations when it can be done without any data loss or change of meaning. Therefore, some messages couldn't be processed and Proton Mail Bridge has to reject the import in order to not cause any unwanted changes nor create invalid messages.
+
 
 ## Email import workflow
 
