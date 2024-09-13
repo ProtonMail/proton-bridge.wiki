@@ -85,7 +85,7 @@ Keep in mind you can only create up to 3 folders and 3 labels on the Proton Mail
 
 ### How to use Proton Mail Bridge to import your messages
 
-When it comes to importing **EML** and **MBOX** files into Proton Mail, you will need to use Proton Mail Bridge and an email client. We recommend Mozilla Thunderbird as it is free, open source, available on Windows, macOS, Linux, and has useful plugins that will help during the process.
+When it comes to importing EML and MBOX files into Proton Mail, you will need to use Proton Mail Bridge and an email client. We recommend Mozilla Thunderbird as it is free, open source, available on Windows, macOS, Linux, and has useful plugins that will help during the process.
 
 Bridge can be downloaded from our website: [https://proton.me/mail/bridge](https://proton.me/mail/bridge)
 
