@@ -20,7 +20,7 @@ This guideline helps you to import your local EML files to Proton Mail without t
 
 # Importing local EML / MBOX files into Proton Mail
 
-Most email providers will use **EML** and **MBOX** for exporting your messages, these file types have been accepted as industry standard over the years. The main difference between EML and MBOX files is that an EML file represents a single email, while an MBOX file represents a folder of emails — essentially a group of EML files.
+Most email providers will use EML and MBOX for exporting your messages, these file types have been accepted as industry standard over the years. The main difference between EML and MBOX files is that an EML file represents a single email, while an MBOX file represents a folder of emails — essentially a group of EML files.
 
 In this article, we will shift the focus to EML files as singular emails, however, bear in mind that the similar rules apply to MBOX imports as well.
 
